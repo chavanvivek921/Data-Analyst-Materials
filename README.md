@@ -1,11 +1,11 @@
 # Data Analyst Materials
 
-Browse 86 course files by subject. The Excel section includes worked examples and practice files. The SQL notes follow a 15-day MySQL course.
+Browse 97 course files by subject. The Excel section includes worked examples and practice files. The SQL notes follow a 15-day MySQL course.
 
 | Subject | Files | Contents |
 | --- | ---: | --- |
 | [Excel](Excel/) | 58 | Workbooks, module notes, daily questions and topic reviews |
-| [SQL](SQL/MySQL/) | 15 | MySQL basics, queries, joins, stored procedures and triggers |
+| [SQL](SQL/MySQL/) | 26 | 15 daily notes, 4 assignments, 5 SQL scripts and 2 reference PDFs |
 | [Statistics](Statistics/) | 8 | [Descriptive statistics](Statistics/01%20Descriptive%20Statistics/), [probability and sampling](Statistics/02%20Probability%20and%20Sampling/), [hypothesis testing](Statistics/03%20Hypothesis%20Testing/) and [exploratory data analysis](Statistics/04%20Exploratory%20Data%20Analysis/) |
 | [Power BI](Power%20BI/) | 1 | A text file linking to Google Drive course materials |
 | [Datasets](Datasets/) | 3 | CSV files covering cars, weather and salaries |
